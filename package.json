@@ -1,6 +1,6 @@
 {
   "name": "@angelopaglialonga81/n8n-nodes-vtiger-crm",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "n8n community node for Vtiger CRM",
   "keywords": [
     "n8n-community-node-package",
@@ -43,6 +43,9 @@
   },
   "peerDependencies": {
     "n8n-workflow": "*"
+  },
+  "peerDependenciesMeta": {
+    "n8n-workflow": { "optional": true }
   },
   "dependencies": {
     "crypto-js": "^4.2.0"
